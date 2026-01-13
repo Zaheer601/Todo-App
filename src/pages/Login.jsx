@@ -4,11 +4,11 @@ import { Link } from 'react-router-dom';
 import { useNavigate } from "react-router-dom";
 import { motion } from 'framer-motion';
 import { login } from '../redux/Slices.js/authSlice';
-import { useSelector,useDispatch } from 'react-redux';
+import { useDispatch } from 'react-redux';
 const Login = () => {
 const dispatch = useDispatch();
 const navigate = useNavigate();
-const auth = useSelector((state) => state.auth);
+
   const [user, setUser] = useState("");
   const [password, setPassword] = useState("");
 

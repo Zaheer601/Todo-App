@@ -5,7 +5,7 @@ export const TodoContext = createContext(null);
 const TodoProvider = ({ children }) => {
   const saved = localStorage.getItem("tasks");
   const [tasks, setTasks] = useState(saved ? JSON.parse(saved) : []);
-const [completed ,setCompleted] = useState(false);
+  const [completed, setCompleted] = useState(false);
 
   useEffect(() => {
     localStorage.setItem("tasks", JSON.stringify(tasks));

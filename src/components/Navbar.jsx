@@ -13,7 +13,7 @@ const Navbar = () => {
             className=" flex items-center gap-1 "
           >
             <logo>
-              <img src="to-do-list.png" width="50px" />
+              <img src="to-do-list.png" width="50px" alt='Todo'/>
             </logo>
 
             <span className=" sm:block text-xl text-white font-sans font-extrabold hidden">

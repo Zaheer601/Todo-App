@@ -1,4 +1,4 @@
-import AddTask from '../components/AddTask';
+
 import { Link } from "react-router-dom";
 import { motion } from 'framer-motion'; 
 const Welcome = () => {
