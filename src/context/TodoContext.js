@@ -5,7 +5,7 @@ export const TodoContext = createContext(null);
 const TodoProvider = ({ children }) => {
   const saved = localStorage.getItem("tasks");
   const [tasks, setTasks] = useState(saved ? JSON.parse(saved) : []);
-  const [completed, setCompleted] = useState(false);
+ 
 
   useEffect(() => {
     localStorage.setItem("tasks", JSON.stringify(tasks));
@@ -29,7 +29,7 @@ const completeTask = (id) => {
 
 
   return (
-    <TodoContext.Provider value={{ tasks, addTask, deleteTask, completeTask, completed }}>
+    <TodoContext.Provider value={{ tasks, addTask, deleteTask, completeTask }}>
       {children}
     </TodoContext.Provider>
   );

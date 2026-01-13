@@ -3,7 +3,7 @@ import { TodoContext } from "../context/TodoContext";
 import { Link } from "react-router-dom";
 
 const Tasks = () => {
-  const { tasks, deleteTask, completeTask, completed } =
+  const { tasks, deleteTask, completeTask,  } =
     useContext(TodoContext);
 
   return (
